@@ -1,7 +1,7 @@
 # Courseproject
 # README
 
-This README file provides instructions on how to run the code for different questions in this project. 
+This README file provides instructions on how to run the code for different tasks in this project. 
 
 ## Preprocessing
 
