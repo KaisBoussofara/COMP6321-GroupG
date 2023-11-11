@@ -7,6 +7,8 @@ This README file provides instructions on how to run the code for different task
 
 1. **Data Preparation**
    - Upload the dataset 'Dataset 1.zip' to Google Drive (Home directory).
+   - Adjust your directory in the Colab according to the location you saved the file.
+   - Make sure that you deleted all non-image-formated files like .DS_Store files as they generate errors during training. 
 
 2. **Running the Code**
    - Execute the 'preprocessing.ipynb' file in  Google Colab
