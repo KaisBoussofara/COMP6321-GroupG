@@ -17,3 +17,4 @@ This README file provides instructions on how to run the code for different task
    - Execute the 'Training+Testing+tSNE.ipynb' file in  Google Colab.
    - Take care as it exceeds more than 4 hours.
    - The model results are saved and shared
+   - If you just invoke the model for tSNE visualization only, it takes 3 to 5 minutes approximately.
