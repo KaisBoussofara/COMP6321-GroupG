@@ -14,6 +14,6 @@ This README file provides instructions on how to run the code for different task
    - Execute the 'preprocessing.ipynb' file in  Google Colab
 
 3. **Training & Testing**
-   - Execute the 'Training & Evaluation.ipynb' file in  Google Colab.
+   - Execute the 'Training+Testing+tSNE.ipynb' file in  Google Colab.
    - Take care as it exceeds more than 4 hours.
    - The model results are saved and shared
