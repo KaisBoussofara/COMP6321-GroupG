@@ -15,6 +15,6 @@ This README file provides instructions on how to run the code for different task
 
 3. **Training & Testing**
    - Execute the 'Training+Testing+tSNE.ipynb' file in  Google Colab.
-   - Take care as it exceeds more than 4 hours.
+   - Take care as it exceeds more than 5 hours (T4 GPU) or 1.33 hours (V100 GPU).
    - The model results are saved and shared
    - If you just invoke the model for tSNE visualization only, it takes 3 to 5 minutes approximately.
